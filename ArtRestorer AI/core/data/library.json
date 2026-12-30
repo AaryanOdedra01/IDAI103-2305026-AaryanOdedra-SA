@@ -1,0 +1,192 @@
+{
+  "articles": [
+    {
+      "topic": "Ethics",
+      "title": "Ethics & Epistemology of AI-Assisted Conservation",
+      "dek": "If a model fills a missing face convincingly, what has the visitor learned about the person who sat for it?",
+      "paragraphs": [
+        "A digital fill can help a visitor follow a broken contour. Its seamless surface can also conceal how little evidence survives. Show the photograph first, outline the gap and offer competing hypotheses alongside the option to leave it open. A plausible likeness is evidence of what the model can generate. Only independent records can support an identification.",
+        "The 1964 Venice Charter addresses monuments and sites. Article 9 draws a boundary where conjecture begins. Applied by analogy to a museum screen, that principle suggests a practical rule. Keep the original capture immutable, label every inferred area and record sources, versions and decisions. Give the viewer an immediate way to withdraw the overlay.",
+        "Physical intervention carries different consequences. A surface darkened by age may preserve a valued patina, traces of use or an artist’s glaze. Removing it to match a brighter prediction risks over-restoration. Minimum intervention asks what change is necessary for the object’s survival. A conservator must weigh that need against irreversible loss. Deleting a digital layer cannot reverse cleaning.",
+        "Training collections can overrepresent familiar workshop traditions. A model might replace a damaged regional ornament with a more common motif or invent a legible inscription. Invite custodians and relevant communities to decide whether a reconstruction should circulate at all. Respect restrictions on sacred imagery, document disagreement and credit the people who supplied the interpretation.",
+        "Before publication, ask a second reader to point out each invented feature without a caption. If they cannot, change the display. The success of a reconstruction lies partly in how clearly it communicates its limits."
+      ],
+      "sources": [
+        "ICOMOS",
+        "ICOM-CC",
+        "ICCROM"
+      ]
+    },
+    {
+      "topic": "Historical Restoration Techniques",
+      "title": "Reading an old repair",
+      "dek": "Yesterday’s repair can be part of today’s historical record.",
+      "paragraphs": [
+        "Earlier restorers sometimes repainted across original passages to make an image appear complete. Later approaches such as tratteggio placed fine strokes within a loss. Seen at a distance the strokes can reunite a form, while close inspection reveals the intervention.",
+        "Study a repaired edge at two distances. Record what joins visually, where texture changes and whether earlier photographs support the proposed boundary. Apparent discontinuity alone cannot date a repair. Even an old addition can document the changing use of a work."
+      ],
+      "sources": [
+        "Getty Conservation Institute",
+        "IIC"
+      ]
+    },
+    {
+      "topic": "Modern Digital Methods",
+      "title": "One surface, several wavelengths",
+      "dek": "A registered image stack lets a researcher compare the same passage under different light.",
+      "paragraphs": [
+        "Visible photography records a baseline. Infrared reflectography can reveal some carbon-rich marks beneath paint. Ultraviolet-induced visible fluorescence may distinguish coatings and areas of retouching. Multispectral imaging samples multiple wavelength bands. None of these views alone establishes authorship or pigment chemistry.",
+        "Align the captures against fixed landmarks and preserve calibration information. Compare a suspected change with the unprocessed frames. A coloured fringe may come from misregistration. Keep any digital infill on a separate layer with a mask and a written explanation. This app simulates wear on an RGB photograph and collects no spectral measurements."
+      ],
+      "sources": [
+        "C2RMF",
+        "The Met",
+        "Getty Conservation Institute"
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "name": "ICOM-CC",
+      "description": "Professional working groups and conservation terminology",
+      "url": "https://www.icom-cc.org/",
+      "topic": "Preservation Organisations"
+    },
+    {
+      "name": "Getty Conservation Institute",
+      "description": "Research and publications on conservation science",
+      "url": "https://www.getty.edu/",
+      "topic": "Preservation Organisations"
+    },
+    {
+      "name": "IIC",
+      "description": "International professional network and technical publications",
+      "url": "https://www.iiconservation.org/",
+      "topic": "Preservation Organisations"
+    },
+    {
+      "name": "ICCROM",
+      "description": "Training and heritage preservation worldwide",
+      "url": "https://www.iccrom.org/",
+      "topic": "Preservation Organisations"
+    },
+    {
+      "name": "The Met",
+      "description": "Object records, collection photography and credit lines",
+      "url": "https://www.metmuseum.org/",
+      "topic": "Academic & Museum Resources"
+    },
+    {
+      "name": "British Museum",
+      "description": "Collection histories and conservation research",
+      "url": "https://www.britishmuseum.org/",
+      "topic": "Academic & Museum Resources"
+    },
+    {
+      "name": "Musée du Louvre",
+      "description": "Collection histories and exhibition interpretation",
+      "url": "https://www.louvre.fr/",
+      "topic": "Academic & Museum Resources"
+    },
+    {
+      "name": "C2RMF",
+      "description": "French museum research and restoration laboratories",
+      "url": "https://c2rmf.fr/",
+      "topic": "Academic & Museum Resources"
+    },
+    {
+      "name": "Google Arts & Culture",
+      "description": "Explore digitised collections, then check the holding museum",
+      "url": "https://artsandculture.google.com/",
+      "topic": "Academic & Museum Resources"
+    },
+    {
+      "name": "ICOMOS",
+      "description": "Monuments, sites and the Venice Charter",
+      "url": "https://www.icomos.org/",
+      "topic": "Preservation Organisations"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Chiaroscuro",
+      "definition": "Modelling form through contrasts of light and shade.",
+      "relevance": "Overbrightening shadows can flatten a composition."
+    },
+    {
+      "term": "Consolidation",
+      "definition": "Stabilisation of weakened material or poor adhesion.",
+      "relevance": "Physical stability may take priority over appearance."
+    },
+    {
+      "term": "Craquelure",
+      "definition": "A network of fine cracks in a paint or coating layer.",
+      "relevance": "Map changes over time before assuming instability."
+    },
+    {
+      "term": "Inpainting",
+      "definition": "Local colour applied within an area of loss.",
+      "relevance": "Document its boundaries separately from original paint."
+    },
+    {
+      "term": "Lacuna",
+      "definition": "A gap in the surviving material or image.",
+      "relevance": "Mark the boundary between evidence and conjecture."
+    },
+    {
+      "term": "Minimum Intervention",
+      "definition": "Limiting change to what the object needs.",
+      "relevance": "Justify each proposed action against the option of observation."
+    },
+    {
+      "term": "Multispectral Imaging",
+      "definition": "Recording a subject in several wavelength bands.",
+      "relevance": "Registered bands can reveal differences invisible in ordinary light."
+    },
+    {
+      "term": "Patina",
+      "definition": "Surface changes associated with age, environment or use.",
+      "relevance": "Consider cultural value before treating a change as damage."
+    },
+    {
+      "term": "Pentimento",
+      "definition": "A change of composition made during creation.",
+      "relevance": "An earlier outline may record an artistic decision."
+    },
+    {
+      "term": "Pigment Loss",
+      "definition": "Loss of colouring material from a surface.",
+      "relevance": "Distinguish missing material from fading."
+    },
+    {
+      "term": "Provenance",
+      "definition": "The documented history of ownership and transfer.",
+      "relevance": "Show gaps openly when tracing acquisition."
+    },
+    {
+      "term": "Reversibility",
+      "definition": "The extent to which an intervention can be undone safely.",
+      "relevance": "Keep an unaltered master and separable digital layers."
+    },
+    {
+      "term": "Support",
+      "definition": "The base bearing an image, such as paper or panel.",
+      "relevance": "Movement of the base can affect layers above it."
+    },
+    {
+      "term": "Tratteggio",
+      "definition": "Retouching with closely spaced fine strokes.",
+      "relevance": "A repair can integrate at a distance and remain visible up close."
+    },
+    {
+      "term": "Underdrawing",
+      "definition": "Preparatory marks beneath a painted surface.",
+      "relevance": "Infrared examination may reveal changes of plan."
+    },
+    {
+      "term": "Varnish Yellowing",
+      "definition": "A transparent coating acquires a warm cast with age.",
+      "relevance": "Apparent colour shifts can originate above the paint."
+    }
+  ]
+}

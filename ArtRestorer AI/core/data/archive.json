@@ -1,0 +1,542 @@
+[
+  {
+    "id": "AR-001",
+    "accession": "99.31",
+    "artist": "J. M. W. Turner",
+    "dates": "1775–1851",
+    "artist_bio": "The London painter and watercolourist made atmospheric light the subject of many of his landscapes.",
+    "title": "Venice, from the Porch of Madonna della Salute",
+    "date": "ca. 1835",
+    "movement": "Romanticism",
+    "period": "ca. 1835",
+    "region": "Europe",
+    "origin": "Britain",
+    "medium": "Oil on canvas",
+    "dimensions": "36 x 48 1/8 in. (91.4 x 122.2 cm)",
+    "historical_context": "Turner looks across the Grand Canal from the steps of Santa Maria della Salute. Repeated pale facades carry the eye from the boats into the haze.",
+    "techniques": "Broken reflections loosen the sharp edges of the buildings.",
+    "pigment_notes": "Ivory, ochre and pale blue. Colour descriptions are visual observations, not laboratory identifications.",
+    "institution": "The Metropolitan Museum of Art",
+    "credit": "Bequest of Cornelius Vanderbilt, 1899",
+    "source_url": "https://www.metmuseum.org/art/collection/search/437853",
+    "image_source": "https://images.metmuseum.org/CRDImages/ep/web-large/DP169568.jpg",
+    "license": "Public domain · Met Open Access CC0",
+    "verification_note": "Met Collection API public-domain flag, accession, medium, dimensions and date checked. Movement labels and visual readings are editorial.",
+    "image_file": "met-437853.webp",
+    "alt": "A bright Venetian canal crowded with boats and distant domes.",
+    "sort_year": 1835,
+    "accession_code": "99.31",
+    "artist_dates": "1775–1851",
+    "repository": "The Metropolitan Museum of Art",
+    "biography": "The London painter and watercolourist made atmospheric light the subject of many of his landscapes.",
+    "cultural_significance": "The Venetian view turns an architectural landmark into a study of changing visibility.",
+    "movement_profile": "Romantic landscape often sets human scale against atmospheric effects.",
+    "related_ids": [
+      "AR-002",
+      "AR-004"
+    ],
+    "damage_annotations": [
+      {
+        "position": [
+          26,
+          28
+        ],
+        "note": "Simulated loss of surface detail. Compare edges against the unaltered photograph."
+      },
+      {
+        "position": [
+          68,
+          42
+        ],
+        "note": "Artificial abrasion. Keep any proposed fill on a removable digital layer."
+      },
+      {
+        "position": [
+          48,
+          77
+        ],
+        "note": "Simulated pale interruption. Toggle the overlay to check how the tonal balance changes."
+      }
+    ]
+  },
+  {
+    "id": "AR-002",
+    "accession": "89.15.21",
+    "artist": "Johannes Vermeer",
+    "dates": "1632–1675",
+    "artist_bio": "Vermeer worked in Delft and often pictured quiet domestic interiors.",
+    "title": "Young Woman with a Water Pitcher",
+    "date": "ca. 1662",
+    "movement": "Dutch Baroque",
+    "period": "ca. 1662",
+    "region": "Europe",
+    "origin": "Netherlands",
+    "medium": "Oil on canvas",
+    "dimensions": "18 x 16 in. (45.7 x 40.6 cm)",
+    "historical_context": "A map of the Netherlands hangs behind the woman. Her hands link the window to the water pitcher.",
+    "techniques": "A white headdress catches window light against the wall.",
+    "pigment_notes": "Blue, lemon and white. Colour descriptions are visual observations, not laboratory identifications.",
+    "institution": "The Metropolitan Museum of Art",
+    "credit": "Marquand Collection, Gift of Henry G. Marquand, 1889",
+    "source_url": "https://www.metmuseum.org/art/collection/search/437881",
+    "image_source": "https://images.metmuseum.org/CRDImages/ep/web-large/DP353257.jpg",
+    "license": "Public domain · Met Open Access CC0",
+    "verification_note": "Met Collection API public-domain flag, accession, medium, dimensions and date checked. Movement labels and visual readings are editorial.",
+    "image_file": "met-437881.webp",
+    "alt": "A woman in a blue dress and white head covering beside a window.",
+    "sort_year": 1662,
+    "accession_code": "89.15.21",
+    "artist_dates": "1632–1675",
+    "repository": "The Metropolitan Museum of Art",
+    "biography": "Vermeer worked in Delft and often pictured quiet domestic interiors.",
+    "cultural_significance": "The map and household vessels connect domestic life to wider networks of exchange.",
+    "movement_profile": "Dutch genre painting makes a quiet domestic gesture carry the drama of a history painting.",
+    "related_ids": [
+      "AR-001",
+      "AR-005"
+    ],
+    "damage_annotations": [
+      {
+        "position": [
+          26,
+          28
+        ],
+        "note": "Simulated loss of surface detail. Compare edges against the unaltered photograph."
+      },
+      {
+        "position": [
+          68,
+          42
+        ],
+        "note": "Artificial abrasion. Keep any proposed fill on a removable digital layer."
+      },
+      {
+        "position": [
+          48,
+          77
+        ],
+        "note": "Simulated pale interruption. Toggle the overlay to check how the tonal balance changes."
+      }
+    ]
+  },
+  {
+    "id": "AR-003",
+    "accession": "13.228.28",
+    "artist": "Attributed to Miskin",
+    "dates": "active late 16th century",
+    "artist_bio": "Miskin worked in the Mughal court atelier under Akbar. Amir Khusrau Dihlavi wrote the poem.",
+    "title": "\"Bahram Gur Sees a Herd of Deer Mesmerized by Dilaram' s Music\", Folio from a Khamsa (Quintet) of Amir Khusrau Dihlavi",
+    "date": "1597–98",
+    "movement": "Mughal miniature",
+    "period": "1597–98",
+    "region": "South Asia",
+    "origin": "India",
+    "medium": "Main support: ink, opaque watercolor, and gold on paper\r Margins: gold on dyed paper",
+    "dimensions": "H. 9 5/8 in. (24.5 cm)\r\nW. 5 15/16 in. (15.1 cm)",
+    "historical_context": "A scene from the Khamsa turns the power of music into a gathering of animals. The attribution concerns the painting, distinct from the text.",
+    "techniques": "Fine contours describe the deer. Painted margins surround the scene.",
+    "pigment_notes": "Gold on dyed paper is recorded by the museum.",
+    "institution": "The Metropolitan Museum of Art",
+    "credit": "Gift of Alexander Smith Cochran, 1913",
+    "source_url": "https://www.metmuseum.org/art/collection/search/446562",
+    "image_source": "https://images.metmuseum.org/CRDImages/is/web-large/DP120803.jpg",
+    "license": "Public domain · Met Open Access CC0",
+    "verification_note": "Met Collection API public-domain flag, accession, medium, dimensions and date checked. Movement labels and visual readings are editorial.",
+    "image_file": "met-446562.webp",
+    "alt": "A Mughal manuscript page with deer, musicians and a patterned border.",
+    "sort_year": 1597,
+    "accession_code": "13.228.28",
+    "artist_dates": "active late 16th century",
+    "repository": "The Metropolitan Museum of Art",
+    "biography": "Miskin worked in the Mughal court atelier under Akbar. Amir Khusrau Dihlavi wrote the poem.",
+    "cultural_significance": "A Persian literary tale enters a Mughal court workshop. The deer make music visible through their attention.",
+    "movement_profile": "Mughal book painting combines close observation with carefully staged narrative.",
+    "related_ids": [
+      "AR-007",
+      "AR-009"
+    ],
+    "damage_annotations": [
+      {
+        "position": [
+          26,
+          28
+        ],
+        "note": "Simulated loss of surface detail. Compare edges against the unaltered photograph."
+      },
+      {
+        "position": [
+          68,
+          42
+        ],
+        "note": "Artificial abrasion. Keep any proposed fill on a removable digital layer."
+      },
+      {
+        "position": [
+          48,
+          77
+        ],
+        "note": "Simulated pale interruption. Toggle the overlay to check how the tonal balance changes."
+      }
+    ]
+  },
+  {
+    "id": "AR-004",
+    "accession": "1993.132",
+    "artist": "Vincent van Gogh",
+    "dates": "1853–1890",
+    "artist_bio": "The Dutch painter worked in Provence during the last years of his life.",
+    "title": "Wheat Field with Cypresses",
+    "date": "1889",
+    "movement": "Post-Impressionism",
+    "period": "1889",
+    "region": "Europe",
+    "origin": "France",
+    "medium": "Oil on canvas",
+    "dimensions": "28 13/16 × 36 3/4 in. (73.2 × 93.4 cm)",
+    "historical_context": "At Saint-Rémy, Van Gogh made the dark vertical of the cypress a counterweight to the sweep of the wheat.",
+    "techniques": "Directional strokes distinguish wheat, clouds and trees.",
+    "pigment_notes": "Wheat yellow, dark green and sky blue. Colour descriptions are visual observations, not laboratory identifications.",
+    "institution": "The Metropolitan Museum of Art",
+    "credit": "Purchase, The Annenberg Foundation Gift, 1993",
+    "source_url": "https://www.metmuseum.org/art/collection/search/436535",
+    "image_source": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-42549-001.jpg",
+    "license": "Public domain · Met Open Access CC0",
+    "verification_note": "Met Collection API public-domain flag, accession, medium, dimensions and date checked. Movement labels and visual readings are editorial.",
+    "image_file": "met-436535.webp",
+    "alt": "A wind-swept wheat field beneath curling clouds and tall cypresses.",
+    "sort_year": 1889,
+    "accession_code": "1993.132",
+    "artist_dates": "1853–1890",
+    "repository": "The Metropolitan Museum of Art",
+    "biography": "The Dutch painter worked in Provence during the last years of his life.",
+    "cultural_significance": "The cypresses make a regional landscape legible through the rhythms of one painter’s hand.",
+    "movement_profile": "Post-Impressionist colour and directional marks can order a scene independently of local colour.",
+    "related_ids": [
+      "AR-001",
+      "AR-005"
+    ],
+    "damage_annotations": [
+      {
+        "position": [
+          26,
+          28
+        ],
+        "note": "Simulated loss of surface detail. Compare edges against the unaltered photograph."
+      },
+      {
+        "position": [
+          68,
+          42
+        ],
+        "note": "Artificial abrasion. Keep any proposed fill on a removable digital layer."
+      },
+      {
+        "position": [
+          48,
+          77
+        ],
+        "note": "Simulated pale interruption. Toggle the overlay to check how the tonal balance changes."
+      }
+    ]
+  },
+  {
+    "id": "AR-005",
+    "accession": "19.164",
+    "artist": "Pieter Bruegel the Elder",
+    "dates": "c. 1525–1569",
+    "artist_bio": "The Netherlandish painter worked in Antwerp and Brussels.",
+    "title": "The Harvesters",
+    "date": "1565",
+    "movement": "Northern Renaissance",
+    "period": "1565",
+    "region": "Europe",
+    "origin": "Netherlands",
+    "medium": "Oil on oak",
+    "dimensions": "Overall, including added strips at top, bottom, and right, 46 7/8 x 63 3/4 in. (119 x 162 cm); original painted surface 45 7/8 x 62 7/8 in. (116.5 x 159.5 cm)",
+    "historical_context": "A seasonal landscape sets workers eating under a tree beside others still cutting grain.",
+    "techniques": "Diagonal paths lead between fields toward a distant harbour.",
+    "pigment_notes": "Gold, green and cool grey. Colour descriptions are visual observations, not laboratory identifications.",
+    "institution": "The Metropolitan Museum of Art",
+    "credit": "Rogers Fund, 1919",
+    "source_url": "https://www.metmuseum.org/art/collection/search/435809",
+    "image_source": "https://images.metmuseum.org/CRDImages/ep/web-large/DP119115.jpg",
+    "license": "Public domain · Met Open Access CC0",
+    "verification_note": "Met Collection API public-domain flag, accession, medium, dimensions and date checked. Movement labels and visual readings are editorial.",
+    "image_file": "met-435809.webp",
+    "alt": "Harvesters at rest beneath a tree on a hillside of ripe grain.",
+    "sort_year": 1565,
+    "accession_code": "19.164",
+    "artist_dates": "c. 1525–1569",
+    "repository": "The Metropolitan Museum of Art",
+    "biography": "The Netherlandish painter worked in Antwerp and Brussels.",
+    "cultural_significance": "Rest and work share a single field, making seasonal labour a subject worthy of sustained scrutiny.",
+    "movement_profile": "Northern Renaissance landscape often combines a panoramic viewpoint with precise everyday detail.",
+    "related_ids": [
+      "AR-004",
+      "AR-002"
+    ],
+    "damage_annotations": [
+      {
+        "position": [
+          26,
+          28
+        ],
+        "note": "Simulated loss of surface detail. Compare edges against the unaltered photograph."
+      },
+      {
+        "position": [
+          68,
+          42
+        ],
+        "note": "Artificial abrasion. Keep any proposed fill on a removable digital layer."
+      },
+      {
+        "position": [
+          48,
+          77
+        ],
+        "note": "Simulated pale interruption. Toggle the overlay to check how the tonal balance changes."
+      }
+    ]
+  },
+  {
+    "id": "AR-006",
+    "accession": "07.286.87",
+    "artist": "Unknown Greek sculptor",
+    "dates": "",
+    "artist_bio": "The museum identifies a Greek maker by culture. An individual name is unknown.",
+    "title": "Bronze diskos thrower",
+    "date": "ca. 480–460 BCE",
+    "movement": "Classical Greek",
+    "period": "Classical",
+    "region": "Mediterranean",
+    "origin": "Greece",
+    "medium": "Bronze",
+    "dimensions": "H. 9 5/8 in. (24.51 cm)",
+    "historical_context": "The small figure captures an athletic event associated with Greek competition.",
+    "techniques": "Modelled bronze describes the weight shift of a throw.",
+    "pigment_notes": "Surface colour is not evidence of an applied pigment.",
+    "institution": "The Metropolitan Museum of Art",
+    "credit": "Rogers Fund, 1907",
+    "source_url": "https://www.metmuseum.org/art/collection/search/247967",
+    "image_source": "https://images.metmuseum.org/CRDImages/gr/web-large/CT16055_001.jpg",
+    "license": "Public domain · Met Open Access CC0",
+    "verification_note": "Met Collection API public-domain flag, accession, medium, dimensions and date checked. Movement labels and visual readings are editorial.",
+    "image_file": "met-247967.webp",
+    "alt": "A small bronze athlete poised to throw a discus.",
+    "sort_year": -480,
+    "accession_code": "07.286.87",
+    "artist_dates": "Unknown",
+    "repository": "The Metropolitan Museum of Art",
+    "biography": "The museum identifies a Greek maker by culture. An individual name is unknown.",
+    "cultural_significance": "The poised athlete places bodily discipline at the centre of Greek visual culture.",
+    "movement_profile": "Early Classical sculpture explores the distribution of weight through a moving figure.",
+    "related_ids": [
+      "AR-005",
+      "AR-007"
+    ],
+    "damage_annotations": [
+      {
+        "position": [
+          26,
+          28
+        ],
+        "note": "Simulated loss of surface detail. Compare edges against the unaltered photograph."
+      },
+      {
+        "position": [
+          68,
+          42
+        ],
+        "note": "Artificial abrasion. Keep any proposed fill on a removable digital layer."
+      },
+      {
+        "position": [
+          48,
+          77
+        ],
+        "note": "Simulated pale interruption. Toggle the overlay to check how the tonal balance changes."
+      }
+    ]
+  },
+  {
+    "id": "AR-007",
+    "accession": "39.20",
+    "artist": "Unidentified makers",
+    "dates": "",
+    "artist_bio": "The names of the tile makers are unknown. The work is associated with Isfahan.",
+    "title": "Mihrab (Prayer Niche)",
+    "date": "dated 755 AH/1354–55 CE",
+    "movement": "Islamic tile mosaic",
+    "period": "dated 755 AH/1354–55 CE",
+    "region": "West Asia",
+    "origin": "Iran",
+    "medium": "Mosaic of polychrome-glazed cut tiles on stonepaste body; set into mortar",
+    "dimensions": "Mihrab\r\n            H. 135 1/16 in. (343.1 cm)\r\n            W. 113 11/16in. (288.7cm)\r\n            Wt. 4,500 lbs. (2041.2 kg)\r\nStorage box:  \r\n             W. 99 in. (251.5 cm)\r\n             D. 41 1/2 in. (105.4 cm)",
+    "historical_context": "A prayer niche indicates the direction of prayer. Bands of calligraphy frame the recess.",
+    "techniques": "Cut glazed tiles fitted in mortar form a continuous design.",
+    "pigment_notes": "Blue and white appear in the glazes.",
+    "institution": "The Metropolitan Museum of Art",
+    "credit": "Harris Brisbane Dick Fund, 1939",
+    "source_url": "https://www.metmuseum.org/art/collection/search/449537",
+    "image_source": "https://images.metmuseum.org/CRDImages/is/web-large/DP235035.jpg",
+    "license": "Public domain · Met Open Access CC0",
+    "verification_note": "Met Collection API public-domain flag, accession, medium, dimensions and date checked. Movement labels and visual readings are editorial.",
+    "image_file": "met-449537.webp",
+    "alt": "An arched prayer niche with tiled inscriptions and geometric ornament.",
+    "sort_year": 1354,
+    "accession_code": "39.20",
+    "artist_dates": "Unknown",
+    "repository": "The Metropolitan Museum of Art",
+    "biography": "The names of the tile makers are unknown. The work is associated with Isfahan.",
+    "cultural_significance": "The niche signals the direction of prayer. Inscriptions and geometry frame that directional function.",
+    "movement_profile": "Cut tile mosaic builds a continuous field of pattern from separate glazed pieces.",
+    "related_ids": [
+      "AR-003",
+      "AR-008"
+    ],
+    "damage_annotations": [
+      {
+        "position": [
+          26,
+          28
+        ],
+        "note": "Simulated loss of surface detail. Compare edges against the unaltered photograph."
+      },
+      {
+        "position": [
+          68,
+          42
+        ],
+        "note": "Artificial abrasion. Keep any proposed fill on a removable digital layer."
+      },
+      {
+        "position": [
+          48,
+          77
+        ],
+        "note": "Simulated pale interruption. Toggle the overlay to check how the tonal balance changes."
+      }
+    ]
+  },
+  {
+    "id": "AR-008",
+    "accession": "2015.300.55",
+    "artist": "Bokushō Shūshō",
+    "dates": "active late 15th–early 16th century",
+    "artist_bio": "A Japanese artist of the Muromachi period, represented here by a hanging scroll.",
+    "title": "Splashed-Ink Landscape",
+    "date": "early 16th century",
+    "movement": "Muromachi ink wash",
+    "period": "Muromachi period (1392–1573)",
+    "region": "East Asia",
+    "origin": "Japan",
+    "medium": "Hanging scroll; ink on paper",
+    "dimensions": "Image: 31 1/2 × 13 3/8 in. (80 × 33.9 cm)\r\nOverall with mounting: 59 13/16 × 14 3/16 in. (152 × 36 cm)\r\nOverall with knobs: 59 13/16 × 16 1/16 in. (152 × 40.8 cm)",
+    "historical_context": "The landscape depends on the viewer reading areas of untouched paper as space.",
+    "techniques": "Diffuse ink washes contrast with small, concentrated marks.",
+    "pigment_notes": "Ink on paper is documented.",
+    "institution": "The Metropolitan Museum of Art",
+    "credit": "Mary Griggs Burke Collection, Gift of the Mary and Jackson Burke Foundation, 2015",
+    "source_url": "https://www.metmuseum.org/art/collection/search/53228",
+    "image_source": "https://images.metmuseum.org/CRDImages/as/web-large/DP-12232-043.jpg",
+    "license": "Public domain · Met Open Access CC0",
+    "verification_note": "Met Collection API public-domain flag, accession, medium, dimensions and date checked. Movement labels and visual readings are editorial.",
+    "image_file": "met-53228.webp",
+    "alt": "A Japanese landscape suggested by pools and strokes of ink.",
+    "sort_year": 1500,
+    "accession_code": "2015.300.55",
+    "artist_dates": "active late 15th–early 16th century",
+    "repository": "The Metropolitan Museum of Art",
+    "biography": "A Japanese artist of the Muromachi period, represented here by a hanging scroll.",
+    "cultural_significance": "An economy of marks invites the viewer to complete the landscape mentally.",
+    "movement_profile": "Muromachi ink painting uses contrasts between washes, emphatic marks and untouched paper.",
+    "related_ids": [
+      "AR-001",
+      "AR-009"
+    ],
+    "damage_annotations": [
+      {
+        "position": [
+          26,
+          28
+        ],
+        "note": "Simulated loss of surface detail. Compare edges against the unaltered photograph."
+      },
+      {
+        "position": [
+          68,
+          42
+        ],
+        "note": "Artificial abrasion. Keep any proposed fill on a removable digital layer."
+      },
+      {
+        "position": [
+          48,
+          77
+        ],
+        "note": "Simulated pale interruption. Toggle the overlay to check how the tonal balance changes."
+      }
+    ]
+  },
+  {
+    "id": "AR-009",
+    "accession": "2000.266",
+    "artist": "Unidentified artist",
+    "dates": "",
+    "artist_bio": "The museum records India as the place of production. No painter is identified in the catalogue data.",
+    "title": "Black Stork in a Landscape",
+    "date": "ca. 1780",
+    "movement": "Company painting",
+    "period": "ca. 1780",
+    "region": "South Asia",
+    "origin": "India",
+    "medium": "Opaque watercolor on European paper",
+    "dimensions": "Painting: H. 21 1/2 in. (54.6 cm)\r\n                 W. 29 3/4in. (75.6cm)\r\nMat: H. 35 1/2 in. (90.2 cm)\r\n        W. 27 in. (68.6 cm)",
+    "historical_context": "Late eighteenth-century natural history painting in India paired close observation with the conventions of portraiture.",
+    "techniques": "Fine feather contours stand out against a receding landscape.",
+    "pigment_notes": "Opaque watercolour on European paper is documented.",
+    "institution": "The Metropolitan Museum of Art",
+    "credit": "Louis E. and Theresa S. Seley Purchase Fund for Islamic Art and Rogers Fund, 2000",
+    "source_url": "https://www.metmuseum.org/art/collection/search/454011",
+    "image_source": "https://images.metmuseum.org/CRDImages/is/web-large/DP234080.jpg",
+    "license": "Public domain · Met Open Access CC0",
+    "verification_note": "Met Collection API public-domain flag, accession, medium, dimensions and date checked. Movement labels and visual readings are editorial.",
+    "image_file": "met-454011.webp",
+    "alt": "A black stork in profile against a low landscape.",
+    "sort_year": 1780,
+    "accession_code": "2000.266",
+    "artist_dates": "Unknown",
+    "repository": "The Metropolitan Museum of Art",
+    "biography": "The museum records India as the place of production. No painter is identified in the catalogue data.",
+    "cultural_significance": "The isolated bird invites close study and prompts questions about the patron’s role in recording nature.",
+    "movement_profile": "Company painting is a broad label for varied South Asian practices shaped by colonial patronage.",
+    "related_ids": [
+      "AR-003",
+      "AR-008"
+    ],
+    "damage_annotations": [
+      {
+        "position": [
+          26,
+          28
+        ],
+        "note": "Simulated loss of surface detail. Compare edges against the unaltered photograph."
+      },
+      {
+        "position": [
+          68,
+          42
+        ],
+        "note": "Artificial abrasion. Keep any proposed fill on a removable digital layer."
+      },
+      {
+        "position": [
+          48,
+          77
+        ],
+        "note": "Simulated pale interruption. Toggle the overlay to check how the tonal balance changes."
+      }
+    ]
+  }
+]

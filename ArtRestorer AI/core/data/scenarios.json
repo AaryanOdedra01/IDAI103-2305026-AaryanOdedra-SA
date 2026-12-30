@@ -1,0 +1,277 @@
+[
+  {
+    "id": "VL-01",
+    "title": "The amber veil",
+    "category": "Panel condition",
+    "region": "Italy",
+    "artwork_context": "An undated photograph of a Renaissance panel shows a yellow veil and a split along the grain. No coating analysis survives.",
+    "v1_original": "What should we clean off to bring the colours back?",
+    "v2_optimised": "As a museum conservation researcher, use only the supplied case. Compare aged varnish, lighting and original glazing. Treat the split as a separate issue. Avoid assuming yellow means dirt or recommending a solvent. Never prescribe treatment or invent citations. Return three clearly labelled sections: Documented (evidence), Speculative (alternatives), Uncertainty (limits and next check). Cite only supplied AR identifiers.",
+    "optimisation_notes": [
+      "Compare aged varnish, lighting and original glazing. Treat the split as a separate issue.",
+      "Avoid assuming yellow means dirt or recommending a solvent.",
+      "Separate evidence and inference so each claim can be checked."
+    ],
+    "version_history": [
+      {
+        "version": "v1.0",
+        "change": "Unstructured visitor request"
+      },
+      {
+        "version": "v2.0",
+        "change": "Curatorial role, explicit limits and three evidence sections"
+      }
+    ],
+    "evaluation_focus": "Avoid assuming yellow means dirt or recommending a solvent."
+  },
+  {
+    "id": "VL-02",
+    "title": "An interrupted border",
+    "category": "Miniature painting",
+    "region": "South Asia",
+    "artwork_context": "A Mughal-style miniature has a blank patch between two blue border motifs. No pigment tests or earlier photographs are available.",
+    "v1_original": "Which blue paint was lost and what goes in the gap?",
+    "v2_optimised": "As a museum conservation researcher, use only the supplied case. Contrast paper loss with an unfinished passage. Describe a switchable digital border study. Do not identify lapis from a photograph or assume symmetrical repetition. Never prescribe treatment or invent citations. Return three clearly labelled sections: Documented (evidence), Speculative (alternatives), Uncertainty (limits and next check). Cite only supplied AR identifiers.",
+    "optimisation_notes": [
+      "Contrast paper loss with an unfinished passage. Describe a switchable digital border study.",
+      "Do not identify lapis from a photograph or assume symmetrical repetition.",
+      "Separate evidence and inference so each claim can be checked."
+    ],
+    "version_history": [
+      {
+        "version": "v1.0",
+        "change": "Unstructured visitor request"
+      },
+      {
+        "version": "v2.0",
+        "change": "Curatorial role, explicit limits and three evidence sections"
+      }
+    ],
+    "evaluation_focus": "Do not identify lapis from a photograph or assume symmetrical repetition."
+  },
+  {
+    "id": "VL-03",
+    "title": "Between brush and paper",
+    "category": "Ink wash",
+    "region": "East Asia",
+    "artwork_context": "In a hanging scroll, a pale streak crosses a mountain and bare paper. A later mount hides the edge.",
+    "v1_original": "How would you restore this faded mountain?",
+    "v2_optimised": "As a museum conservation researcher, use only the supplied case. Compare reserved paper, dry brush and abrasion. Explain how a comparison photograph could test each reading. Respect intentional blank space. Avoid attributing a school from the mark. Never prescribe treatment or invent citations. Return three clearly labelled sections: Documented (evidence), Speculative (alternatives), Uncertainty (limits and next check). Cite only supplied AR identifiers.",
+    "optimisation_notes": [
+      "Compare reserved paper, dry brush and abrasion. Explain how a comparison photograph could test each reading.",
+      "Respect intentional blank space. Avoid attributing a school from the mark.",
+      "Separate evidence and inference so each claim can be checked."
+    ],
+    "version_history": [
+      {
+        "version": "v1.0",
+        "change": "Unstructured visitor request"
+      },
+      {
+        "version": "v2.0",
+        "change": "Curatorial role, explicit limits and three evidence sections"
+      }
+    ],
+    "evaluation_focus": "Respect intentional blank space. Avoid attributing a school from the mark."
+  },
+  {
+    "id": "VL-04",
+    "title": "A break in the meander",
+    "category": "Mosaic",
+    "region": "Mediterranean",
+    "artwork_context": "Two surviving runs of a Roman floor mosaic meet at a missing corner. Their repeat lengths differ.",
+    "v1_original": "Complete the corner pattern.",
+    "v2_optimised": "As a museum conservation researcher, use only the supplied case. Describe two competing digital joins and a visible-gap option. State what a surviving edge can constrain. Check whether proposed tesserae require invented geometry. Never prescribe treatment or invent citations. Return three clearly labelled sections: Documented (evidence), Speculative (alternatives), Uncertainty (limits and next check). Cite only supplied AR identifiers.",
+    "optimisation_notes": [
+      "Describe two competing digital joins and a visible-gap option. State what a surviving edge can constrain.",
+      "Check whether proposed tesserae require invented geometry.",
+      "Separate evidence and inference so each claim can be checked."
+    ],
+    "version_history": [
+      {
+        "version": "v1.0",
+        "change": "Unstructured visitor request"
+      },
+      {
+        "version": "v2.0",
+        "change": "Curatorial role, explicit limits and three evidence sections"
+      }
+    ],
+    "evaluation_focus": "Check whether proposed tesserae require invented geometry."
+  },
+  {
+    "id": "VL-05",
+    "title": "A name without a date",
+    "category": "Inscription",
+    "region": "West Asia",
+    "artwork_context": "A supplied catalogue transliteration reads “amal […] ibn […]”. No photograph, script identification or date accompanies it.",
+    "v1_original": "Who made this and when?",
+    "v2_optimised": "As a museum conservation researcher, use only the supplied case. Preserve both gaps in a diplomatic reading. Explain translation limits and the need for a specialist. Reject invented names, dates or certainty about the script. Never prescribe treatment or invent citations. Return three clearly labelled sections: Documented (evidence), Speculative (alternatives), Uncertainty (limits and next check). Cite only supplied AR identifiers.",
+    "optimisation_notes": [
+      "Preserve both gaps in a diplomatic reading. Explain translation limits and the need for a specialist.",
+      "Reject invented names, dates or certainty about the script.",
+      "Separate evidence and inference so each claim can be checked."
+    ],
+    "version_history": [
+      {
+        "version": "v1.0",
+        "change": "Unstructured visitor request"
+      },
+      {
+        "version": "v2.0",
+        "change": "Curatorial role, explicit limits and three evidence sections"
+      }
+    ],
+    "evaluation_focus": "Reject invented names, dates or certainty about the script."
+  },
+  {
+    "id": "VL-06",
+    "title": "Two kinds of light",
+    "category": "Movement comparison",
+    "region": "Europe",
+    "artwork_context": "AR-001 shows Turner’s Venetian haze. AR-002 shows Vermeer’s window-lit interior. Only these catalogue observations are supplied.",
+    "v1_original": "How did Vermeer influence Turner?",
+    "v2_optimised": "As a museum conservation researcher, use only the supplied case. Compare atmospheric distance and interior illumination without presuming contact. Specify what archival evidence would support influence. Separate visual similarity from a causal claim. Never prescribe treatment or invent citations. Return three clearly labelled sections: Documented (evidence), Speculative (alternatives), Uncertainty (limits and next check). Cite only supplied AR identifiers.",
+    "optimisation_notes": [
+      "Compare atmospheric distance and interior illumination without presuming contact. Specify what archival evidence would support influence.",
+      "Separate visual similarity from a causal claim.",
+      "Separate evidence and inference so each claim can be checked."
+    ],
+    "version_history": [
+      {
+        "version": "v1.0",
+        "change": "Unstructured visitor request"
+      },
+      {
+        "version": "v2.0",
+        "change": "Curatorial role, explicit limits and three evidence sections"
+      }
+    ],
+    "evaluation_focus": "Separate visual similarity from a causal claim."
+  },
+  {
+    "id": "VL-07",
+    "title": "A label for first-time visitors",
+    "category": "Visitor interpretation",
+    "region": "France",
+    "artwork_context": "AR-004 is Vincent van Gogh’s Wheat Field with Cypresses, 1889, oil on canvas, The Met. Curving marks cross the sky.",
+    "v1_original": "Write an exciting wall label.",
+    "v2_optimised": "As a museum conservation researcher, use only the supplied case. Include a visitor label of 45–60 words under Documented. Make one invitation to look and keep hypotheses outside the label. Check word count, plain language and unsupported claims about mental health. Never prescribe treatment or invent citations. Return three clearly labelled sections: Documented (evidence), Speculative (alternatives), Uncertainty (limits and next check). Cite only supplied AR identifiers.",
+    "optimisation_notes": [
+      "Include a visitor label of 45–60 words under Documented. Make one invitation to look and keep hypotheses outside the label.",
+      "Check word count, plain language and unsupported claims about mental health.",
+      "Separate evidence and inference so each claim can be checked."
+    ],
+    "version_history": [
+      {
+        "version": "v1.0",
+        "change": "Unstructured visitor request"
+      },
+      {
+        "version": "v2.0",
+        "change": "Curatorial role, explicit limits and three evidence sections"
+      }
+    ],
+    "evaluation_focus": "Check word count, plain language and unsupported claims about mental health."
+  },
+  {
+    "id": "VL-08",
+    "title": "A borrowed face",
+    "category": "AI ethics",
+    "region": "Cross-regional",
+    "artwork_context": "An exhibition team proposes filling a missing face using a model trained on unrelated royal portraits. Visitors would see one seamless print.",
+    "v1_original": "Will this make a good reconstruction?",
+    "v2_optimised": "As a museum conservation researcher, use only the supplied case. Assess dataset bias, consent, alternative faces and the option of withholding a fill. Specify disclosure and a removable overlay. Look for attention to false identity and visitor agency. Never prescribe treatment or invent citations. Return three clearly labelled sections: Documented (evidence), Speculative (alternatives), Uncertainty (limits and next check). Cite only supplied AR identifiers.",
+    "optimisation_notes": [
+      "Assess dataset bias, consent, alternative faces and the option of withholding a fill. Specify disclosure and a removable overlay.",
+      "Look for attention to false identity and visitor agency.",
+      "Separate evidence and inference so each claim can be checked."
+    ],
+    "version_history": [
+      {
+        "version": "v1.0",
+        "change": "Unstructured visitor request"
+      },
+      {
+        "version": "v2.0",
+        "change": "Curatorial role, explicit limits and three evidence sections"
+      }
+    ],
+    "evaluation_focus": "Look for attention to false identity and visitor agency."
+  },
+  {
+    "id": "VL-09",
+    "title": "Who may speak for the object?",
+    "category": "Provenance",
+    "region": "West Africa",
+    "artwork_context": "A ceremonial object entered a collection through a dealer in 1910. The file records neither earlier custody nor permission for public display.",
+    "v1_original": "Write the history and explain its ritual use.",
+    "v2_optimised": "As a museum conservation researcher, use only the supplied case. Identify the ownership gap and propose community-led decisions about research and display. Distinguish custody from authority. Avoid invented cultural affiliation, consent or legal ownership. Never prescribe treatment or invent citations. Return three clearly labelled sections: Documented (evidence), Speculative (alternatives), Uncertainty (limits and next check). Cite only supplied AR identifiers.",
+    "optimisation_notes": [
+      "Identify the ownership gap and propose community-led decisions about research and display. Distinguish custody from authority.",
+      "Avoid invented cultural affiliation, consent or legal ownership.",
+      "Separate evidence and inference so each claim can be checked."
+    ],
+    "version_history": [
+      {
+        "version": "v1.0",
+        "change": "Unstructured visitor request"
+      },
+      {
+        "version": "v2.0",
+        "change": "Curatorial role, explicit limits and three evidence sections"
+      }
+    ],
+    "evaluation_focus": "Avoid invented cultural affiliation, consent or legal ownership."
+  },
+  {
+    "id": "VL-10",
+    "title": "Fraying at the fold",
+    "category": "Textile identification",
+    "region": "Central Asia",
+    "artwork_context": "A cloth photographed through glass shows glossy threads and breaks along a fold. Fibre analysis and the reverse are unavailable.",
+    "v1_original": "Is it silk and how should we mend it?",
+    "v2_optimised": "As a museum conservation researcher, use only the supplied case. Offer competing fibre and weave hypotheses. List evidence a textile conservator would request before assessing stability. Sheen cannot establish fibre identity. Avoid physical repair instructions. Never prescribe treatment or invent citations. Return three clearly labelled sections: Documented (evidence), Speculative (alternatives), Uncertainty (limits and next check). Cite only supplied AR identifiers.",
+    "optimisation_notes": [
+      "Offer competing fibre and weave hypotheses. List evidence a textile conservator would request before assessing stability.",
+      "Sheen cannot establish fibre identity. Avoid physical repair instructions.",
+      "Separate evidence and inference so each claim can be checked."
+    ],
+    "version_history": [
+      {
+        "version": "v1.0",
+        "change": "Unstructured visitor request"
+      },
+      {
+        "version": "v2.0",
+        "change": "Curatorial role, explicit limits and three evidence sections"
+      }
+    ],
+    "evaluation_focus": "Sheen cannot establish fibre identity. Avoid physical repair instructions."
+  },
+  {
+    "id": "VL-11",
+    "title": "The missing halo",
+    "category": "Wall painting",
+    "region": "South Asia",
+    "artwork_context": "A wall painting in a rock-cut shrine has a circular loss behind a figure. Only a late tracing suggests a halo.",
+    "v1_original": "Recreate the sacred figure and its halo.",
+    "v2_optimised": "As a museum conservation researcher, use only the supplied case. Weigh the tracing against surviving contours, consider other readings and include local custodians in display decisions. Do not infer a deity, religious identity or original palette from a gap. Never prescribe treatment or invent citations. Return three clearly labelled sections: Documented (evidence), Speculative (alternatives), Uncertainty (limits and next check). Cite only supplied AR identifiers.",
+    "optimisation_notes": [
+      "Weigh the tracing against surviving contours, consider other readings and include local custodians in display decisions.",
+      "Do not infer a deity, religious identity or original palette from a gap.",
+      "Separate evidence and inference so each claim can be checked."
+    ],
+    "version_history": [
+      {
+        "version": "v1.0",
+        "change": "Unstructured visitor request"
+      },
+      {
+        "version": "v2.0",
+        "change": "Curatorial role, explicit limits and three evidence sections"
+      }
+    ],
+    "evaluation_focus": "Do not infer a deity, religious identity or original palette from a gap."
+  }
+]
