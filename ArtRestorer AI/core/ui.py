@@ -194,23 +194,33 @@ def footer():
             with st.expander('Reading preferences'):
                 preferences('footer')
             with st.popover('API Connection Diagnostics'):
-                cfg=load()
+                cfg = load()
+                err_msg = ''
                 try:
                     cfg.validate()
-                    valid=True
-                except ValueError:
-                    valid=False
-                st.text('Local model · '+cfg.model if valid else 'Offline · No compatible local model configured.')
-                st.caption('Local server only. Top-K is omitted. Each test sends one short request.')
-                if st.button('Test AI Connection',disabled=not valid):
-                    slot=st.empty()
-                    try:
-                        with slot.container():
-                            loading_plate('Testing the connection…')
-                        llm_client.test_connection(cfg)
-                        st.success('Model replied.')
-                    except llm_client.ClientError as e:
-                        error_banner(e.status,e.detail,e.hint)
-                    finally:
-                        slot.empty()
-                st.caption(f"{s.get('live_calls',0)} live calls · {s.get('cache_hits',0)} cache hits · {s.get('total_tokens',0)} reported tokens")
+                    valid = True
+                except ValueError as exc:
+                    valid = False
+                    err_msg = str(exc)
+
+                if valid:
+                    provider_label = 'Gemini (Native REST)' if cfg.resolved_provider == 'gemini' else 'OpenAI-Compatible'
+                    html(f'<p style="color:#1F1B18;margin:0 0 6px 0;"><b>Connected · {safe(provider_label)}</b><br>'
+                         f'<code style="color:#5E1922;">{safe(cfg.model)}</code></p>')
+                    st.caption('Each connection test sends one short manual request.')
+                    if st.button('Test AI Connection'):
+                        slot = st.empty()
+                        try:
+                            with slot.container():
+                                loading_plate('Testing the connection…')
+                            llm_client.test_connection(cfg)
+                            st.success('Model replied successfully.')
+                        except llm_client.ClientError as e:
+                            error_banner(e.status, e.detail, e.hint)
+                        finally:
+                            slot.empty()
+                else:
+                    html('<p style="color:#1F1B18;margin:0 0 6px 0;"><b>Offline · API not configured</b></p>')
+                    st.caption(err_msg or 'Add ARTRESTORER_API_URL, ARTRESTORER_MODEL, ARTRESTORER_API_KEY, and ARTRESTORER_PROVIDER in Streamlit Secrets.')
+
+                st.caption(f"{s.get('live_calls', 0)} live calls · {s.get('cache_hits', 0)} cache hits · {s.get('total_tokens', 0)} reported tokens")
